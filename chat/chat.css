@@ -1,0 +1,380 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.back{
+    display: none;
+}
+
+.container {
+    width: fit-content;
+    /* padding: 10px; */
+    height: fit-content;
+    border-radius: 10px;
+    margin: auto;
+    border: 2px solid;
+    background-color: bisque;
+}
+
+#LogForm {
+    display: flex;
+    gap: 10px;
+}
+
+#_chats {
+    width: 50%;
+    background: linear-gradient(rgba(128, 0, 128, 0.45), rgba(4, 4, 138, 0.432), rgba(255, 255, 0, 0.413), rgba(162, 213, 222, 0.527));
+    height: inherit;
+    position: static;
+    border: 2px solid;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    font-family: sans-serif;
+}
+
+.container_rep {
+    width: 96%;
+    padding: 20px 10px;
+}
+
+form {
+    display: flex;
+    justify-content: space-around;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+
+#error {
+    text-align: center;
+    color: red;
+    font-size: 15px;
+}
+
+nav input {
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+
+nav button {
+    width: fit-content;
+    padding: 9px;
+    border-radius: 5px;
+    background-color: rebeccapurple;
+    color: white;
+    border: none;
+}
+
+#logout {
+    display: none;
+}
+
+#Sent {
+    width: 100%;
+    height: 250px;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    background: linear-gradient(to top, rgba(255, 0, 0, 0.518), rgba(255, 255, 0, 0.486), rgba(0, 128, 0, 0.514), rgba(165, 42, 42, 0.537), rgba(128, 0, 128, 0.573));
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+#txarea {
+    width: 90%;
+    max-width: 90%;
+    max-height: 70px;
+    background-color: rgb(170, 230, 232);
+    color: rgb(107, 73, 73);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: -webkit-grab;
+}
+
+#send_message {
+    width: fit-content;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: rebeccapurple;
+    color: white;
+    margin-top: 10px;
+}
+
+#both_container {
+    display: none;
+    width: 97%;
+    padding: 10px;
+    height: inherit;
+    height: 390px;
+    /* margin-top: 130px; */
+}
+
+#messages {
+    width: 95%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    padding: 10px;
+    height: 96%;
+}
+
+.emptyAnimation {
+    width: 90%;
+    scrollbar-width: none;
+    padding: 10px;
+    height: 98%;
+    background-color: rgb(0, 255, 8);
+}
+
+#greet {
+    text-align: center;
+    color: blue;
+    font-size: 20px;
+}
+
+#message_to {
+    width: 130px;
+    border: none;
+    padding: 10px;
+    background-color: beige;
+    color: rgb(22, 22, 63);
+}
+
+#message_to::placeholder {
+    color: rgb(35, 16, 53);
+}
+
+.sending {
+    margin-top: 10px;
+    max-width: 100%;
+    height: fit-content;
+    border-radius: inherit;
+    color: rgb(241, 239, 238);
+
+}
+
+.carry {
+    display: flex;
+    justify-content: space-between;
+}
+
+.carry div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: green;
+}
+
+#msg_error {
+    color: red;
+    text-align: center;
+}
+
+.send {
+    /* margin-left: 60%; */
+    width: 180px;
+    height: fit-content;
+    border-radius: 5px;
+    background-color: rgb(17, 3, 201);
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.receive {
+    width: 180px;
+    height: inherit;
+    border-radius: 5px;
+    background-color: rgb(17, 214, 17);
+    padding: 10px 10px;
+    margin-top: 10px;
+}
+
+.cont_send {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.dr {
+    float: right;
+    align-items: flex-end;
+}
+
+.time{
+    width: fit-content;
+    padding: 4px;
+    border-radius: 5px;
+    background-color: rgb(41, 41, 138);
+    color: white;
+    font-size: 14px;
+}
+
+#block {
+    display: flex;
+    gap: 10px;
+}
+
+.message_body {
+    width: 50%;
+    height: inherit;
+    overflow: hidden;
+    background: radial-gradient(rgba(208, 138, 8, 0.395), rgba(128, 0, 128, 0.24), white);
+    padding: 10px;
+}
+
+.des_chat {
+    width: fit-content;
+    height: fit-content;
+    border-radius: 6px;
+    background-color: blue;
+    color: white;
+    font-size: 1.6rem;
+    padding: 7px;
+    transition: all 0.4s ease-in-out;
+}
+
+.des_chat:hover {
+    background-color: aliceblue;
+    color: blue;
+    transform: skew(5deg);
+}
+
+.change {
+    background-color: white;
+    color: blue;
+}
+
+.change{
+    background-color: green;
+    color: white;
+}
+.colors{
+    background-color: rgb(215, 215, 41);
+    color: rgb(182, 47, 47);
+}
+
+#sign_up{
+    grid-template-columns: repeat(2,150px);
+    gap: 15px;
+    display: none;
+}
+
+.sign{
+    color: blue;
+    font-size: 23px;
+    text-decoration: underline;
+}
+
+.sign_display{
+    display: none;
+}
+
+@media (max-width:800px){
+    #both_container {
+    width: 97%;
+    padding: 10px;
+    margin: auto;
+    height: inherit;
+    height: 390px;
+    /* margin-top: 130px; */
+    flex-direction: column;
+
+}
+
+#Sent {
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#messages {
+    width: 95%;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    padding: 10px;
+    height: 96%;
+}
+
+.message_body {
+    width: 100%;
+    height: inherit;
+    overflow: hidden;
+    background: radial-gradient(rgba(208, 138, 8, 0.395), rgba(128, 0, 128, 0.24), white);
+    padding: 10px;
+}
+
+#_chats {
+    width: 100%;
+    height: fit-content;
+    flex-direction: row;
+    gap: 5px;
+    padding: 10px;
+}
+
+.des_chat {
+    border-radius: 6px;
+    font-size: 0.8rem;
+    padding: 5px;
+}
+
+.mess{
+    font-size: 15px;
+}
+
+.sign{
+    font-size: 16px;
+}
+
+}
+
+@media (max-width:400px){
+    nav input {
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#LogForm {
+    flex-wrap: wrap;
+    gap: 5px;
+    /* flex-direction: column; */
+}
+
+#sign_up{
+    width: fit-content;
+    grid-template-columns: repeat(2,100px);
+    gap: 5px;
+    column-gap: 10px;
+}
+
+#send_message {
+    font-size: 15px;
+    height: 40px;
+}
+
+#messages {
+    width: 100%;
+    padding: 5px;
+}
+}

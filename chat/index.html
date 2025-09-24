@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="content">
+            <nav>
+                <div id="error"></div>
+                <div id="greet"></div>
+                <button class="back">&looparrowleft;</button>
+                <form action="" id="LogForm">
+                    <input type="text" name="name" id="name" placeholder="Name:">
+                    <input type="text" name="password" id="password" placeholder="Password:">
+                    <button id="lo">&RightArrow;</button>
+                </form>
+                <p class="mess">Don't have an account <span class="sign">click Here </span> to create an account</p>
+                <form action="" id="sign_up">
+                    <input type="text" placeholder="First Name" required id="first_n">
+                    <input type="text" name="" id="second_n" placeholder="Second Name"  required >
+                    <input type="text" name="" id="sign_password" placeholder="Enter password">
+                    <input type="text" name="" id="sign_phone" placeholder="Enter phone">
+                    <button>Submit</button>
+                </form>
+                <button id="logout">logout</button>
+            </nav>
+
+            <div id="both_container">
+                <div id="_chats"></div>
+                <div class="message_body">
+                    <div class="emptyAnimation"></div>
+                    <div id="messages">
+                        <div id="Sent"></div>
+                        <div class="hod">
+                            <div id="msg_error"></div>
+                            <div class="carry">
+                                <div>
+                                    <input type="text" placeholder="To who?" id="message_to">
+                                    <div id="msg_with">hello how are you doing</div>
+                                </div>
+                                <button id="send_message">&UpTeeArrow;</button>
+                            </div>
+                            <textarea name="textarea" id="txarea"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="chat.js"></script>
+</body>
+
+</html>
